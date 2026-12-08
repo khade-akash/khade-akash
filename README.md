@@ -1,16 +1,117 @@
-# 👋 Hi there, I'm Akash Khade!
+
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi+there+%F0%9F%91%8B%2C+Akash+here.;Aspiring+Cloud+Network+Engineer;AWS+%7C+Linux+%7C+DevOps+%7C+Networking" alt="Typing SVG" />
+</div>
+
+<h3 align="center">☁️ Aspiring Cloud Network Engineer & DevOps Enthusiast from India 🇮🇳</h3>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=khade-akash&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Akash Khade" />
+  <img src="https://img.shields.io/github/followers/khade-akash?label=Followers&style=for-the-badge&color=0e75b6" alt="followers" />
+</div>
+
+---
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2500&pause=1000&color=0E75B6&center=true&vCenter=true&width=800&lines=Hi+there+%F0%9F%91%8B%2C+Akash+here!;Welcome+to+my+GitHub+Profile!;Aspiring+Cloud+%26+DevOps+Engineer;AWS+%7C+Linux+%7C+Networking" alt="Typing Animation" />
+## 🎯 About Me
 
-<h3>☁️ Aspiring Cloud & DevOps Engineer | Networking Enthusiast 🇮🇳</h3>
+</div>
 
-<a href="https://github.com/khade-akash">
+- 🔭 Currently learning **Cloud Networking & DevOps**
+- 🌱 Exploring **AWS, Linux, Networking, Python & Cisco Technologies**
+- 🛠️ Exploring **Docker, Kubernetes, Jenkins, Terraform & Git**
+- 📋 Interested in **Automation and Infrastructure Management**
+- 🎯 Goal: **Building a career in Cloud Networking & DevOps**
+- 📫 Reach me: **akukhade2626@gmail.com**
+- ⚡ Fun fact: **I automate things so I can drink more coffee ☕**
+
+---
+
+<div align="center">
+
+## 🛠️ Tech Stack
+
+</div>
+
+### ☁️ Cloud & Infrastructure
+<p align="left">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
+</p>
+
+### 🐳 DevOps & CI/CD
+<p align="left">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+</p>
+
+### 🌐 Networking
+<p align="left">
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"/>
+  <img src="https://img.shields.io/badge/Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Packet Tracer"/>
+</p>
+
+### 💻 Languages & Scripting
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+</p>
+
+---
+
+<div align="center">
+
+## 🏆 GitHub Trophies
+
+<img src="https://github-profile-trophy.vercel.app/?username=khade-akash&theme=darkhub&no-frame=true&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 📊 GitHub Stats
+
+</div>
+
+<table align="center">
+  <tr>
+    <td>
+      <img height="180em" src="https://github-readme-stats.vercel.app/api?username=khade-akash&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+    </td>
+    <td>
+      <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khade-akash&layout=compact&langs_count=8&theme=tokyonight"/>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=khade-akash&theme=tokyonight" alt="GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+
+## 🤝 Connect with Me
+
+<a href="https://github.com/khade-akash" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="https://www.linkedin.com/in/akash-khade-385514360/">
+<a href="https://www.linkedin.com/in/akash-khade-385514360/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+<a href="mailto:akukhade2626@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=100&section=footer"/>
 </div>
