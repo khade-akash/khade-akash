@@ -6,9 +6,9 @@
 
 ### ☁️ Aspiring Cloud & DevOps Engineer | Tech Enthusiast 🇮🇳
 
-\<img src="[https://komarev.com/ghpvc/?username=khade-akash&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=khade-akash\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" />
+\<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" />
 
-\<img src="[https://img.shields.io/github/followers/khade-akash?label=Followers&style=for-the-badge&color=0e75b6](https://img.shields.io/github/followers/khade-akash?label=Followers\&style=for-the-badge\&color=0e75b6)" />
+\<img src="[https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=for-the-badge&color=0e75b6](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers\&style=for-the-badge\&color=0e75b6)" />
 
 \</div>
 
@@ -26,7 +26,7 @@
 - 🐳 Interested in **Docker, Kubernetes & CI/CD**
 - 🔧 Passionate about automation and infrastructure
 - 🎯 Goal: Become a skilled Cloud / DevOps Engineer
-- 📫 Reach me: [**akukhade2626@gmail.com**](mailto\:akukhade2626@gmail.com)
+- 📫 Reach me: [YOUR_EMAIL@gmail.com](mailto\:YOUR_EMAIL@gmail.com)
 - ⚡ Fun fact: I love turning coffee into code ☕
 
 ---
@@ -51,7 +51,9 @@
 
 ### 🌐 Networking
 
-\<p> \<img src="[https://skillicons.dev/icons?i=cisco](https://skillicons.dev/icons?i=cisco)" /> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=cisco](https://skillicons.dev/icons?i=cisco)" />
+\</p>
 
 ---
 
@@ -59,11 +61,11 @@
 
 ## 📊 GitHub Stats
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=khade-akash&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=khade-akash\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=khade-akash&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=khade-akash\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
 
-\<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=khade-akash&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=khade-akash\&theme=tokyonight\&hide_border=true)"/>
+\<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)"/>
 
 \</div>
 
@@ -73,7 +75,7 @@
 
 ## 🏆 GitHub Trophies
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=khade-akash&theme=darkhub&no-frame=true&margin-w=10&column=7](https://github-profile-trophy.vercel.app/?username=khade-akash\&theme=darkhub\&no-frame=true\&margin-w=10\&column=7)"/>
+\<img src="[https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=darkhub&no-frame=true&margin-w=10&column=7](https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME\&theme=darkhub\&no-frame=true\&margin-w=10\&column=7)"/>
 
 \</div>
 
@@ -83,7 +85,7 @@
 
 ## 🐍 Contribution Snake Animation
 
-\<img src="[https://raw.githubusercontent.com/khade-akash/khade-akash/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/khade-akash/khade-akash/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake Animation"/>
+\<img src="[https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake Animation"/>
 
 \</div>
 
@@ -93,11 +95,11 @@
 
 ## 🤝 Connect With Me
 
-\<a href="[https://github.com/khade-akash](https://github.com/khade-akash)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+\<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-\<a href="[https://www.linkedin.com/in/akash-khade-385514360/](https://www.linkedin.com/in/akash-khade-385514360/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-\<a href="mailto\:akukhade2626\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+\<a href="mailto\:YOUR_EMAIL\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
 
 \</div>
 
