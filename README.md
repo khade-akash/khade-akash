@@ -2,100 +2,114 @@
 
 \<div align="center">
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=750&lines=Hi+there+%F0%9F%91%8B%2C+Akash+Khade+here!;Aspiring+Cloud+%26+DevOps+Engineer;Exploring+AWS+%7C+Linux+%7C+Networking;Building+My+Cloud+Journey+%E2%98%81%EF%B8%8F](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=28\&duration=3000\&pause=1000\&color=0E75B6\&center=true\&vCenter=true\&width=750\&lines=Hi+there+%F0%9F%91%8B%2C+Akash+Khade+here!;Aspiring+Cloud+%26+DevOps+Engineer;Exploring+AWS+%7C+Linux+%7C+Networking;Building+My+Cloud+Journey+%E2%98%81%EF%B8%8F)" alt="Typing SVG" />
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2500&pause=1000&color=0E75B6&center=true&vCenter=true&width=800&lines=Hi+there+%F0%9F%91%8B%2C+Akash+here!;Welcome+to+my+GitHub+Profile!;Aspiring+Cloud+%26+DevOps+Engineer;AWS+%7C+Linux+%7C+Networking;Dream+Big+%7C+Learn+Daily+%7C+Build+Always](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=28\&duration=2500\&pause=1000\&color=0E75B6\&center=true\&vCenter=true\&width=800\&lines=Hi+there+%F0%9F%91%8B%2C+Akash+here!;Welcome+to+my+GitHub+Profile!;Aspiring+Cloud+%26+DevOps+Engineer;AWS+%7C+Linux+%7C+Networking;Dream+Big+%7C+Learn+Daily+%7C+Build+Always)" alt="Typing Animation" />
 
-### ☁️ Aspiring Cloud & DevOps Engineer | Networking Enthusiast 🇮🇳
+\<h3>☁️ Aspiring Cloud & DevOps Engineer | Networking Enthusiast 🇮🇳\</h3>
 
-\<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" />
+\<img src="[https://komarev.com/ghpvc/?username=khade-akash&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=khade-akash\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" /> \<img src="[https://img.shields.io/github/followers/khade-akash?label=FOLLOWERS&style=for-the-badge&color=blue](https://img.shields.io/github/followers/khade-akash?label=FOLLOWERS\&style=for-the-badge\&color=blue)" />
 
 \</div>
 
 ---
 
+\<div align="center">
+
 ## 🎯 About Me
 
+\</div>
+
 - 👨‍💻 Hi, I'm **Akash Khade**.
-- ☁️ Passionate about **Cloud Computing, DevOps & Networking**.
-- 🌱 Currently learning and exploring cloud technologies.
-- 🐧 Interested in Linux, Automation and Infrastructure.
-- 🔭 Working on improving my technical and problem-solving skills.
-- 🎯 Goal: Build a career in Cloud Engineering / DevOps.
-- 📫 Reach me at: [**YOUR_EMAIL@gmail.com**](mailto\:YOUR_EMAIL@gmail.com)
-- ⚡ Fun fact: I love learning new technologies and building things!
+- ☁️ Interested in **Cloud Computing & DevOps**.
+- 🌱 Exploring AWS, Linux, Networking and Automation.
+- 🐧 Passionate about learning new technologies.
+- 🚀 Building my technical skills through hands-on projects.
+- 🎯 Goal: Become a Cloud / DevOps Engineer.
+- 📫 Email: [**akukhade2626@gmail.com**](mailto\:akukhade2626@gmail.com)
+- ⚡ Fun fact: I believe consistency creates success!
 
 ---
 
+\<div align="center">
+
 ## 🛠️ Tech Stack & Tools
+
+\</div>
 
 ### ☁️ Cloud & Infrastructure
 
-\<p> \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge\&logo=terraform\&logoColor=white)"/> \</p>
+\<p align="center"> \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge\&logo=terraform\&logoColor=white)"/> \</p>
 
-### 🐳 DevOps & Tools
+### 🐳 DevOps & CI/CD
 
-\<p> \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge\&logo=jenkins\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</p>
+\<p align="center"> \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge\&logo=jenkins\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</p>
 
 ### 🌐 Networking
 
-\<p>
+\<p align="center">
 \<img src="[https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)"/>
 \<img src="[https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cloudflare&logoColor=white](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge\&logo=cloudflare\&logoColor=white)"/>
 \</p>
 
-### 💻 Programming & Scripting
+### 💻 Languages & Scripting
 
-\<p>
+\<p align="center">
 \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
 \<img src="[https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge\&logo=gnubash\&logoColor=white)"/>
 \</p>
 
 ---
 
-## 📊 GitHub Statistics
-
 \<div align="center">
 
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&include_all_commits=true)"/>
+## 🏅 GitHub Trophies
 
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight)"/>
-
-\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight)" alt="GitHub Streak"/>
+\<img src="[https://github-profile-trophy.vercel.app/?username=khade-akash&theme=darkhub&no-frame=true&margin-w=15&margin-h=15&column=7](https://github-profile-trophy.vercel.app/?username=khade-akash\&theme=darkhub\&no-frame=true\&margin-w=15\&margin-h=15\&column=7)" />
 
 \</div>
 
 ---
 
-## 🏆 GitHub Trophies
+\<div align="center">
+
+## 📊 GitHub Stats
+
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=khade-akash&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=khade-akash\&show_icons=true\&theme=tokyonight\&include_all_commits=true\&count_private=true)"/>
+
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=khade-akash&layout=compact&langs_count=8&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=khade-akash\&layout=compact\&langs_count=8\&theme=tokyonight)"/>
+
+\</div>
 
 \<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
+\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=khade-akash&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=khade-akash\&theme=tokyonight)" alt="GitHub Streak" />
 
 \</div>
 
 ---
 
-## 🚀 Featured Projects
+\<div align="center">
 
-- 🔹 **Project 1:** Add your best GitHub project here.
-- 🔹 **Project 2:** Add your Cloud or DevOps project here.
-- 🔹 **Project 3:** Add your Networking or Automation project here.
+## 🐍 My Contribution Graph
+
+\<img src="[https://raw.githubusercontent.com/khade-akash/khade-akash/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/khade-akash/khade-akash/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake Animation" />
+
+\</div>
 
 ---
+
+\<div align="center">
 
 ## 🤝 Connect With Me
 
-\<div align="center">
-
-\<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">
+\<a href="[https://github.com/khade-akash](https://github.com/khade-akash)">
 \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
 \</a>
 
-\<a href="YOUR_LINKEDIN_URL">
+\<a href="[https://www.linkedin.com/in/akash-khade-385514360/](https://www.linkedin.com/in/akash-khade-385514360/)">
 \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
 \</a>
 
-\<a href="mailto\:YOUR_EMAIL\@gmail.com">
+\<a href="mailto\:akukhade2626\@gmail.com">
 \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
 \</a>
 
@@ -107,8 +121,8 @@
 
 ### 💙 Thanks for visiting my profile!
 
-**Keep Learning | Keep Building | Keep Growing 🚀**
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=500&lines=Keep+Learning+%F0%9F%93%9A;Keep+Building+%F0%9F%9A%80;Keep+Growing+%F0%9F%8C%B1](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=0E75B6\&center=true\&vCenter=true\&width=500\&lines=Keep+Learning+%F0%9F%93%9A;Keep+Building+%F0%9F%9A%80;Keep+Growing+%F0%9F%8C%B1)" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0e75b6\&height=100\&section=footer)"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0e75b6\&height=120\&section=footer)"/>
 
 \</div>
