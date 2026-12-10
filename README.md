@@ -49,10 +49,7 @@
 </p>
 
 ### 🌐 Networking
-<p align="left">
-  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"/>
-  <img src="https://img.shields.io/badge/Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Packet Tracer"/>
-</p>
+
 
 ### 💻 Languages & Scripting
 <p align="left">
