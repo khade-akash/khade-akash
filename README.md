@@ -8,7 +8,6 @@
   <img src="https://komarev.com/ghpvc/?username=khade-akash&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Akash Khade" />
 
 ---
-
 <div align="center">
 
 ## 🎯 About Me
