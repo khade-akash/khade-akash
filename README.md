@@ -1,13 +1,16 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi+there+%F0%9F%91%8B%2C+Akash+here.;Aspiring+Cloud+Network+Engineer;AWS+%7C+Linux+%7C+DevOps+%7C+Networking" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi+there+%F0%9F%91%8B%2C+Vishal+here.;Cloud+Network+Engineer+in+the+Making;AWS+%7C+Linux+%7C+DevOps+%7C+Networking" alt="Typing SVG" />
 </div>
 
 <h3 align="center">☁️ Aspiring Cloud Network Engineer & DevOps Enthusiast from India 🇮🇳</h3>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=khade-akash&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Akash Khade" />
+  <img src="https://komarev.com/ghpvc/?username=vishalsyntax&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="vishalsyntax" />
+  <img src="https://img.shields.io/github/followers/vishalsyntax?label=Followers&style=for-the-badge&color=0e75b6" alt="followers" />
+</div>
 
 ---
+
 <div align="center">
 
 ## 🎯 About Me
@@ -15,11 +18,13 @@
 </div>
 
 - 🔭 Currently learning **Cloud Networking & DevOps**
-- 🌱 Exploring **AWS, Linux, Networking**
-- 🛠️ Exploring **Docker, Kubernetes, Jenkins, Terraform & Git**
-- 📋 Interested in **Automation and Infrastructure Management**
-- 🎯 Goal: **Building a career in Cloud Networking & DevOps**
-- 📫 Reach me: **akukhade2626@gmail.com**
+- 🌱 Exploring **AWS, Linux, Networking, Python & Cisco Technologies**
+- 🛠️ Hands-on with **Docker, Kubernetes, Jenkins, Terraform & Git**
+- 📋 Managing projects with **Jira**
+- 🏅 Completed **Cisco Basic Networking & Cisco Packet Tracer** courses
+- 🎯 Goal: **Cracking a Cloud Network Engineer role**
+- 📫 Reach me: **thatvishal007@gmail.com**
+- ⚡ Fun fact: **I automate things so I can drink more coffee ☕**
 
 ---
 
@@ -42,10 +47,14 @@
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
   <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
 </p>
 
 ### 🌐 Networking
-
+<p align="left">
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"/>
+  <img src="https://img.shields.io/badge/Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Packet Tracer"/>
+</p>
 
 ### 💻 Languages & Scripting
 <p align="left">
@@ -57,10 +66,20 @@
 
 <div align="center">
 
+## 🏅 Certifications & Courses
+
+</div>
+
+| Course | Provider | Status |
+|--------|----------|--------|
+| Cisco Basic Networking | Cisco | ✅ Completed |
+| Cisco Packet Tracer | Cisco / Networking Academy | ✅ Completed |
+
+---
+<div align="center">
+
 ## 🏆 GitHub Trophies
-
-<img src="https://github-profile-trophy.vercel.app/?username=khade-akash&theme=darkhub&no-frame=true&margin-w=15&margin-h=15" alt="GitHub Trophies" />
-
+  <marquee> <img src="https://github-profile-trophy.vercel.app/?username=vishalsyntax&theme=darkhub&no-frame=true&margin-w=15&margin-h=15&column=9" alt="vishalsyntax" /> </marquee>
 </div>
 
 ---
@@ -73,17 +92,13 @@
 
 <table align="center">
   <tr>
-    <td>
-      <img height="180em" src="https://github-readme-stats.vercel.app/api?username=khade-akash&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    </td>
-    <td>
-      <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khade-akash&layout=compact&langs_count=8&theme=tokyonight"/>
-    </td>
+    <td><img height="180em" src="https://github-readme-stats.vercel.app/api?username=vishalsyntax&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/></td>
+    <td><img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalsyntax&layout=compact&langs_count=8&theme=tokyonight"/></td>
   </tr>
 </table>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=khade-akash&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishalsyntax&theme=tokyonight" alt="vishalsyntax" />
 </div>
 
 ---
@@ -92,18 +107,24 @@
 
 ## 🤝 Connect with Me
 
-<a href="https://github.com/khade-akash" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/akash-khade-385514360/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:akukhade2626@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
 </div>
 
+<div align="center">
+  <marquee>
+  <a href="https://www.linkedin.com/in/vishal0x/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://instagram.com/thatvishal007" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://leetcode.com/u/thatvishal007" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+  <a href="https://www.codechef.com/users/vishal0x" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+  </a>
+  </marquee>
+</div>
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=100&section=footer"/>
 </div>
