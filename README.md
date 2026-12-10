@@ -18,10 +18,8 @@
 </div>
 
 - 🔭 Currently learning **Cloud Networking & DevOps**
-- 🌱 Exploring **AWS, Linux, Networking, Python & Cisco Technologies**
+- 🌱 Exploring **AWS, Linux, Networking**
 - 🛠️ Hands-on with **Docker, Kubernetes, Jenkins, Terraform & Git**
-- 📋 Managing projects with **Jira**
-- 🏅 Completed **Cisco Basic Networking & Cisco Packet Tracer** courses
 - 🎯 Goal: **Cracking a Cloud Network Engineer role**
 - 📫 Reach me: **akukhade2626@gmail.com**
 - ⚡ Fun fact: **I automate things so I can drink more coffee ☕**
@@ -51,10 +49,6 @@
 </p>
 
 ### 🌐 Networking
-<p align="left">
-  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"/>
-  <img src="https://img.shields.io/badge/Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Packet Tracer"/>
-</p>
 
 ### 💻 Languages & Scripting
 <p align="left">
@@ -66,14 +60,6 @@
 
 <div align="center">
 
-## 🏅 Certifications & Courses
-
-</div>
-
-| Course | Provider | Status |
-|--------|----------|--------|
-| Cisco Basic Networking | Cisco | ✅ Completed |
-| Cisco Packet Tracer | Cisco / Networking Academy | ✅ Completed |
 
 ---
 <div align="center">
