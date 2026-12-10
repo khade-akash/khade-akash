@@ -64,10 +64,6 @@
 ---
 <div align="center">
 
-## 🏆 GitHub Trophies
-  <marquee> <img src="https://github-profile-trophy.vercel.app/?username=khade-akash&theme=darkhub&no-frame=true&margin-w=15&margin-h=15&column=9" alt="khade-akash" /> </marquee>
-</div>
-
 ---
 
 <div align="center">
