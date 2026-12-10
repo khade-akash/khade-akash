@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi+there+%F0%9F%91%8B%2C+Akash+here.;Aspiring+Cloud+Network+Engineer;AWS+%7C+Linux+%7C+DevOps+%7C+Networking" alt="Typing SVG" />
 </div>
