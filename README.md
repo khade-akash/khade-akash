@@ -19,12 +19,11 @@
 </div>
 
 - 🔭 Currently learning **Cloud Networking & DevOps**
-- 🌱 Exploring **AWS, Linux, Networking, Python & Cisco Technologies**
+- 🌱 Exploring **AWS, Linux, Networking**
 - 🛠️ Exploring **Docker, Kubernetes, Jenkins, Terraform & Git**
 - 📋 Interested in **Automation and Infrastructure Management**
 - 🎯 Goal: **Building a career in Cloud Networking & DevOps**
 - 📫 Reach me: **akukhade2626@gmail.com**
-- ⚡ Fun fact: **I automate things so I can drink more coffee ☕**
 
 ---
 
