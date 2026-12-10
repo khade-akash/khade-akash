@@ -7,8 +7,6 @@
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=khade-akash&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Akash Khade" />
-  <img src="https://img.shields.io/github/followers/khade-akash?label=Followers&style=for-the-badge&color=0e75b6" alt="followers" />
-</div>
 
 ---
 
